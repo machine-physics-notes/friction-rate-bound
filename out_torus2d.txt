@@ -1,0 +1,4 @@
+field 0, friction (1, 1): Q/(g Qh + L0/g) from 1.0152 to 1.1284; slopes 0.323 to 0.916; change of Q at g = 0.6 with ten instead of eight velocity levels 2.7e-03
+field 0, friction (1, 4): Q/(g Qh + L0/g) from 1.0051 to 1.0573; slopes 0.580 to 0.968; change of Q at g = 0.6 with ten instead of eight velocity levels 5.8e-04
+field 3, friction (1, 1): Q/(g Qh + L0/g) from 1.1175 to 1.4760; slopes 0.106 to 0.643; change of Q at g = 0.6 with ten instead of eight velocity levels 2.9e-06
+field 3, friction (1, 4): Q/(g Qh + L0/g) from 1.0269 to 1.1862; slopes 0.220 to 0.871; change of Q at g = 0.6 with ten instead of eight velocity levels 5.1e-08

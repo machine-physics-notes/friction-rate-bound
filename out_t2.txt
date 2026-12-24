@@ -1,0 +1,36 @@
+barrier 2.0T  min Q/bound 1.001237  max 1.7594 at g=0.491; slope range -0.9251 0.9965
+   g=  0.020  k/k_TST exact 0.0406   interpolation 0.0470  ratio 1.1563
+   g=  0.045  k/k_TST exact 0.0839   interpolation 0.1044  ratio 1.2437
+   g=  0.099  k/k_TST exact 0.1663   interpolation 0.2300  ratio 1.3833
+   g=  0.221  k/k_TST exact 0.3077   interpolation 0.4887  ratio 1.5879
+   g=  0.491  k/k_TST exact 0.5045   interpolation 0.8876  ratio 1.7594
+   g=  1.092  k/k_TST exact 0.6523   interpolation 1.0336  ratio 1.5845
+   g=  2.432  k/k_TST exact 0.5563   interpolation 0.6843  ratio 1.2301
+   g=  5.412  k/k_TST exact 0.3204   interpolation 0.3399  ratio 1.0608
+   g= 12.046  k/k_TST exact 0.1540   interpolation 0.1560  ratio 1.0133
+   g= 26.812  k/k_TST exact 0.0702   interpolation 0.0704  ratio 1.0027
+   Theorem 2: Q(g e^c)/Q(g) over its lower bound, at least 1.0002803; upper bound over Q(g e^c)/Q(g), at least 1.0000005
+barrier 5.0T  min Q/bound 1.004096  max 1.8615 at g=0.894; slope range -0.9486 0.9903
+   g=  0.020  k/k_TST exact 0.0393   interpolation 0.0451  ratio 1.1476
+   g=  0.045  k/k_TST exact 0.0823   interpolation 0.1002  ratio 1.2185
+   g=  0.099  k/k_TST exact 0.1649   interpolation 0.2217  ratio 1.3446
+   g=  0.221  k/k_TST exact 0.3101   interpolation 0.4789  ratio 1.5441
+   g=  0.491  k/k_TST exact 0.5191   interpolation 0.9291  ratio 1.7900
+   g=  1.092  k/k_TST exact 0.6901   interpolation 1.2645  ratio 1.8324
+   g=  2.432  k/k_TST exact 0.6414   interpolation 0.9623  ratio 1.5003
+   g=  5.412  k/k_TST exact 0.4280   interpolation 0.5028  ratio 1.1748
+   g= 12.046  k/k_TST exact 0.2240   interpolation 0.2336  ratio 1.0427
+   g= 26.812  k/k_TST exact 0.1047   interpolation 0.1057  ratio 1.0091
+   Theorem 2: Q(g e^c)/Q(g) over its lower bound, at least 1.0007764; upper bound over Q(g e^c)/Q(g), at least 1.0000049
+barrier 8.0T  min Q/bound 1.007820  max 2.2072 at g=0.894; slope range -0.9671 0.9831
+   g=  0.020  k/k_TST exact 0.0507   interpolation 0.0617  ratio 1.2174
+   g=  0.045  k/k_TST exact 0.1074   interpolation 0.1372  ratio 1.2784
+   g=  0.099  k/k_TST exact 0.2127   interpolation 0.3035  ratio 1.4268
+   g=  0.221  k/k_TST exact 0.3880   interpolation 0.6547  ratio 1.6873
+   g=  0.491  k/k_TST exact 0.6185   interpolation 1.2638  ratio 2.0434
+   g=  1.092  k/k_TST exact 0.7732   interpolation 1.6971  ratio 2.1950
+   g=  2.432  k/k_TST exact 0.7109   interpolation 1.2739  ratio 1.7921
+   g=  5.412  k/k_TST exact 0.5078   interpolation 0.6620  ratio 1.3038
+   g= 12.046  k/k_TST exact 0.2846   interpolation 0.3071  ratio 1.0793
+   g= 26.812  k/k_TST exact 0.1366   interpolation 0.1389  ratio 1.0172
+   Theorem 2: Q(g e^c)/Q(g) over its lower bound, at least 1.0013425; upper bound over Q(g e^c)/Q(g), at least 1.0000152

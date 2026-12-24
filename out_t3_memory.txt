@@ -1,0 +1,15 @@
+control, very short memory (c = 200) against the memoryless solver: Q = 6.4857 and 6.5042
+control, weak-friction limit with c = 1e6 against the memoryless one: Ql = 1.7819 and 1.7860
+weak-friction limit with memory: c = 0.3: Ql = 46.3172, c = 1.0: Ql = 5.8106, c = 3.0: Ql = 2.2403
+c=0.3 g=0.3 Q=191.178 sum=155.057 ratio=1.2330
+c=0.3 g=1.0 Q=47.1414 sum=48.5376 ratio=0.9712
+c=0.3 g=3.0 Q=14.8838 sum=22.1002 ratio=0.6735
+c=0.3 g=10.0 Q=13.7705 sum=26.8356 ratio=0.5131
+c=1.0 g=0.3 Q=25.5589 sum=20.0347 ratio=1.2757
+c=1.0 g=1.0 Q=8.95656 sum=8.03096 ratio=1.1153
+c=1.0 g=3.0 Q=6.47214 sum=8.59802 ratio=0.7527
+c=1.0 g=10.0 Q=17.9744 sum=22.7849 ratio=0.7889
+c=3.0 g=0.3 Q=12.2913 sum=8.13378 ratio=1.5111
+c=3.0 g=1.0 Q=6.06812 sum=4.46068 ratio=1.3604
+c=3.0 g=3.0 Q=7.17764 sum=7.40793 ratio=0.9689
+c=3.0 g=10.0 Q=20.9467 sum=22.4279 ratio=0.9340

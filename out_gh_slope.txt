@@ -1,0 +1,4 @@
+tested 19540 mismatches 0
+c 1.0 slope at g=3,10,100 [np.float64(-0.9237), np.float64(-1.0805), np.float64(-1.0099)]
+c 10.0 slope at g=3,10,100 [np.float64(-0.8451), np.float64(-0.9898), np.float64(-1.0008)]
+c 100.0 slope at g=3,10,100 [np.float64(-0.8334), np.float64(-0.9815), np.float64(-0.9999)]

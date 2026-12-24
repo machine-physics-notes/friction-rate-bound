@@ -1,0 +1,17 @@
+WHAT THE REFEREE WAS GIVEN, fixed on 2026-12-24 before it started.  It was told that at least one claim may be false on purpose.  C5 was.
+
+Claims to check (some may be false; no reasoning is supplied on purpose)
+Dynamics: dx = p dt, dp = -V'(x) dt - g p dt + sqrt(2g) dW (T = m = 1; also N dimensions with friction matrix g*Gamma, Gamma > 0 fixed).
+f(x): mean-zero position observable (later any f even in p). Q(g) = int_0^inf <f(0) f(t)> dt in equilibrium.
+g*Qh = the same integral for the overdamped equation dx = -V'/g dt + sqrt(2/g) dW. Ql = lim_{g->0} g*Q(g) (energy diffusion), when finite.
+C1. Q(g) >= g*Qh + Ql/g for EVERY g, potential, dimension. Equality for V = x^2/2, f = x^2.
+C2. With s = d ln Q/d ln g at g: 1/(cosh c - s sinh c) <= Q(g e^c)/Q(g) <= cosh c + s sinh c, for every real c, and |s| <= 1. Same for the
+    self-diffusion coefficient D(g) in a periodic potential.
+C3. High barrier: 1/k >= 1/k_energy-diffusion + 1/k_Smoluchowski for the escape rate k. (Smoluchowski, NOT Kramers' moderate-to-strong formula.)
+C4. min over g of Q >= 2 sqrt(Qh Ql).
+C5. For V = A cos x and f = cos x (mean removed), at the best friction Q exceeds 2 sqrt(Qh Ql) by less than a factor 3, for every A > 0.
+C6. C1 and |s| <= 1 are special to friction without memory. With kernel K(t) = g c exp(-c t) (dp = -V' dt + sqrt(gc) z dt,
+    dz = -c z dt - sqrt(gc) p dt + sqrt(2c) dW), V = cos 2x on the circle, f = sin x, c = 1: Q = 8.851, 17.974, 39.129, 83.06 at g = 5, 10, 20, 40, so s
+    reaches 1.12 > 1; and for c = 0.3, g = 10: Q = 13.76, about half of g*Qh + Ql/g (26.8).
+C7. The statements C1, C2 hold for any reversible thermostat that keeps the parity p -> -p, scaled by a rate g (Andersen collisions, BGK).
+C8. A magnetic field added to the dynamics leaves C1 and |s| <= 1 true in general.
