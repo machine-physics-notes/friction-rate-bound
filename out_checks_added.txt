@@ -1,0 +1,35 @@
+PART 3  from the stored outputs
+  simulation c = 1.0, g = 5: 8.991 +- 0.208;  spectral 8.8507;  apart by +0.67 standard errors
+  simulation c = 1.0, g = 10: 18.362 +- 0.539;  spectral 17.9744;  apart by +0.72 standard errors
+  simulation c = 1.0, g = 20: 38.641 +- 0.436;  spectral 39.1289;  apart by -1.12 standard errors
+  simulation c = 0.3, g = 20: 30.802 +- 0.705;  spectral 30.2193;  apart by +0.83 standard errors
+  the fifth value, 13.70 +- 0.07 at c = 0.3, g = 10, is quoted in referee/REPORT.md only;  spectral 13.7612;  apart by -0.87 standard errors
+  out_t3_memory.txt: the sum bound fails (ratio below 1) in 7 of 12 cases and holds in 5
+
+PART 2  the eight stored points of referee/t2.py for Theorem 1:  slack = Q/(g Qh + Ql/g) - 1
+        Ql(a, b): a points of quadrature in each stretch of energies, b points in x; the search used Ql(16, 300)
+  run 0: g = 5.778, 1064 evaluations, stored slack 0.001689 | again with Ql(16, 300) 0.001690 | Ql(60, 1500) 0.001719 | Ql(120, 6000) 0.001719 | Ql(240, 24000) 0.001719 | that and a finer Q 0.001719 | coarse Ql / finest Ql - 1 = +0.29%
+  run 1: g = 5.972, 1176 evaluations, stored slack 0.001661 | again with Ql(16, 300) 0.001665 | Ql(60, 1500) 0.001628 | Ql(120, 6000) 0.001628 | Ql(240, 24000) 0.001628 | that and a finer Q 0.001628 | coarse Ql / finest Ql - 1 = -2.46%
+  run 2: g = 7.001, 1120 evaluations, stored slack 0.004013 | again with Ql(16, 300) 0.004017 | Ql(60, 1500) 0.004023 | Ql(120, 6000) 0.004023 | Ql(240, 24000) 0.004023 | that and a finer Q 0.004023 | coarse Ql / finest Ql - 1 = +0.10%
+  run 3: g = 0.356, 1064 evaluations, stored slack 0.003317 | again with Ql(16, 300) 0.003169 | Ql(60, 1500) 0.007631 | Ql(120, 6000) 0.007910 | Ql(240, 24000) 0.007893 | that and a finer Q 0.007904 | coarse Ql / finest Ql - 1 = +0.51%
+  run 4: g = 6.869, 1456 evaluations, stored slack 0.000794 | again with Ql(16, 300) 0.000794 | Ql(60, 1500) 0.000731 | Ql(120, 6000) 0.000733 | Ql(240, 24000) 0.000733 | that and a finer Q 0.000733 | coarse Ql / finest Ql - 1 = -0.40%
+  run 5: g = 0.333, 1176 evaluations, stored slack 0.003155 | again with Ql(16, 300) 0.003357 | Ql(60, 1500) 0.030102 | Ql(120, 6000) 0.029816 | Ql(240, 24000) 0.029898 | that and a finer Q 0.029296 | coarse Ql / finest Ql - 1 = +3.10%
+  run 6: g = 6.753, 1400 evaluations, stored slack 0.003463 | again with Ql(16, 300) 0.003455 | Ql(60, 1500) 0.003444 | Ql(120, 6000) 0.003447 | Ql(240, 24000) 0.003446 | that and a finer Q 0.003446 | coarse Ql / finest Ql - 1 = -0.37%
+  run 7: g = 6.821, 1344 evaluations, stored slack 0.001074 | again with Ql(16, 300) 0.001075 | Ql(60, 1500) 0.001069 | Ql(120, 6000) 0.001069 | Ql(240, 24000) 0.001069 | that and a finer Q 0.001069 | coarse Ql / finest Ql - 1 = -0.42%
+  smallest slack with the finest Ql and the finer Q: 0.000733;   all eight above 0: True
+
+PART 1  torus2d.py with K Fourier modes in each direction and N levels of velocity; the stored run has K = 4, N = 8
+  K = 4, N = 8   field 0, friction (1, 1):   Q at g = 0.6: 0.9065 (+0.0% against K = 4, N = 8)   Q/(g Qh + L0/g) from 1.0152 to 1.1284
+  K = 4, N = 8   field 0, friction (1, 4):   Q at g = 0.6: 1.1479 (+0.0% against K = 4, N = 8)   Q/(g Qh + L0/g) from 1.0051 to 1.0573
+  K = 4, N = 8   field 3, friction (1, 1):   Q at g = 0.6: 2.1990 (+0.0% against K = 4, N = 8)   Q/(g Qh + L0/g) from 1.1175 to 1.4760
+  K = 4, N = 8   field 3, friction (1, 4):   Q at g = 0.6: 2.1945 (+0.0% against K = 4, N = 8)   Q/(g Qh + L0/g) from 1.0269 to 1.1862
+  K = 2, N = 3   field 0, friction (1, 1):   Q at g = 0.6: 0.7767 (-14.3% against K = 4, N = 8)   Q/(g Qh + L0/g) from 1.0183 to 1.1762
+  K = 2, N = 3   field 0, friction (1, 4):   Q at g = 0.6: 1.0906 (-5.0% against K = 4, N = 8)   Q/(g Qh + L0/g) from 1.0058 to 1.0693
+  K = 2, N = 3   field 3, friction (1, 1):   Q at g = 0.6: 2.0600 (-6.3% against K = 4, N = 8)   Q/(g Qh + L0/g) from 1.1208 to 1.5123
+  K = 2, N = 3   field 3, friction (1, 4):   Q at g = 0.6: 2.1584 (-1.6% against K = 4, N = 8)   Q/(g Qh + L0/g) from 1.0273 to 1.1910
+  K = 1, N = 2   field 0, friction (1, 1):   Q at g = 0.6: 1.2430 (+37.1% against K = 4, N = 8)   Q/(g Qh + L0/g) from 1.0042 to 1.0389
+  K = 1, N = 2   field 0, friction (1, 4):   Q at g = 0.6: 1.2787 (+11.4% against K = 4, N = 8)   Q/(g Qh + L0/g) from 1.0021 to 1.0312
+  K = 1, N = 2   field 3, friction (1, 1):   Q at g = 0.6: 2.5184 (+14.5% against K = 4, N = 8)   Q/(g Qh + L0/g) from 1.1102 to 1.4231
+  K = 1, N = 2   field 3, friction (1, 4):   Q at g = 0.6: 2.3093 (+5.2% against K = 4, N = 8)   Q/(g Qh + L0/g) from 1.0256 to 1.1762
+
+done

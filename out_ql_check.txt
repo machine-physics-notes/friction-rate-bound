@@ -1,0 +1,48 @@
+PART 1  closed forms against direct quadrature, A = 5:  F0, T, S
+  E =  -4.0   closed forms -2.5921822407 2.8844227724 2.8464402281   direct -2.5921822407 2.8844227724 2.8464402281
+  E =   0.3   closed forms -1.4139167643 3.3636926579 16.1573832379   direct -1.4139167643 3.3636926579 16.1573832379
+  E =   4.9   closed forms 2.9760280809 6.6109570911 35.0270986838   direct 2.9760280809 6.6109570911 35.0270986838
+  E =   5.2   closed forms 2.4815458866 5.9581642857 37.1494497058   direct 2.4815458866 5.9581642857 37.1494497058
+  E =   9.0   closed forms 0.4866402630 3.1703302342 52.1995415852   direct 0.4866402630 3.1703302342 52.1995415852
+  largest relative difference 8.7e-13
+PART 2  Ql on four grids of energies (20,000 to 1,280,000 points on each side of the barrier top), the value the last two point to
+        if the error falls with the square of the number of points, and the value that t1.py stored
+  A = 0.5:  0.1028868479  0.1028868599  0.1028868606  0.1028868607  ->  0.1028868607   (the two halves of the flux cancel to 1e-11)   stored 0.1028841624   stored/finer - 1 = -2.62e-05
+  A = 2.0:  0.1126208006  0.1126209008  0.1126209071  0.1126209075  ->  0.1126209075   (the two halves of the flux cancel to 3e-10)   stored 0.1126077719   stored/finer - 1 = -1.17e-04
+  A = 5.0:  0.0135417181  0.0135419411  0.0135419550  0.0135419559  ->  0.0135419559   (the two halves of the flux cancel to 2e-07)   stored 0.0135313740   stored/finer - 1 = -7.81e-04
+PART 3  Q at A = 5, g = 0.03 with more Fourier modes (t1.py uses M = 28; it computes Q with N = 2060 and with N = 3090 levels of velocity and prints the second)
+  M = 28, N = 2060:  Q = 0.4515162841   g Qh = 0.0000959463
+  M = 28, N = 3090:  Q = 0.4515162841   g Qh = 0.0000959463
+  M = 40, N = 2060:  Q = 0.4515162817   g Qh = 0.0000959463
+  M = 40, N = 3090:  Q = 0.4515162817   g Qh = 0.0000959463
+  largest relative difference between these 5.3e-09
+PART 4  the 27 ratios Q/(g Qh + Ql/g): as stored, and with the finer Ql
+  A = 0.5  g =  0.03   stored 1.040885   with the finer Ql 1.040858
+  A = 0.5  g =  0.10   stored 1.203933   with the finer Ql 1.203903
+  A = 0.5  g =  0.30   stored 1.589399   with the finer Ql 1.589369
+  A = 0.5  g =  0.60   stored 1.632753   with the finer Ql 1.632736
+  A = 0.5  g =  1.00   stored 1.436260   with the finer Ql 1.436253
+  A = 0.5  g =  1.70   stored 1.216419   with the finer Ql 1.216416
+  A = 0.5  g =  3.00   stored 1.082132   with the finer Ql 1.082131
+  A = 0.5  g = 10.00   stored 1.008033   with the finer Ql 1.008033
+  A = 0.5  g = 30.00   stored 1.000900   with the finer Ql 1.000900
+  A = 2.0  g =  0.03   stored 1.002418   with the finer Ql 1.002301
+  A = 2.0  g =  0.10   stored 1.012379   with the finer Ql 1.012262
+  A = 2.0  g =  0.30   stored 1.047289   with the finer Ql 1.047175
+  A = 2.0  g =  0.60   stored 1.083539   with the finer Ql 1.083440
+  A = 2.0  g =  1.00   stored 1.092732   with the finer Ql 1.092661
+  A = 2.0  g =  1.70   stored 1.069999   with the finer Ql 1.069961
+  A = 2.0  g =  3.00   stored 1.035020   with the finer Ql 1.035005
+  A = 2.0  g = 10.00   stored 1.004107   with the finer Ql 1.004106
+  A = 2.0  g = 30.00   stored 1.000469   with the finer Ql 1.000469
+  A = 5.0  g =  0.03   stored 1.000830   with the finer Ql 1.000048
+  A = 5.0  g =  0.10   stored 1.001062   with the finer Ql 1.000282
+  A = 5.0  g =  0.30   stored 1.002097   with the finer Ql 1.001330
+  A = 5.0  g =  0.60   stored 1.003952   with the finer Ql 1.003229
+  A = 5.0  g =  1.00   stored 1.006091   with the finer Ql 1.005455
+  A = 5.0  g =  1.70   stored 1.007728   with the finer Ql 1.007260
+  A = 5.0  g =  3.00   stored 1.006421   with the finer Ql 1.006169
+  A = 5.0  g = 10.00   stored 1.001147   with the finer Ql 1.001116
+  A = 5.0  g = 30.00   stored 1.000138   with the finer Ql 1.000134
+  smallest: 1.0000483 at A = 5.0, g = 0.03 (stored 1.000830);   largest: 1.632736 at A = 0.5, g = 0.6;   below 1: 0 of 27
+done

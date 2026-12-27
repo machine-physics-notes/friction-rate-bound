@@ -1,0 +1,23 @@
+PART 1  control: H = 3 at g = 0.5, 1, 2, 4, 8 against referee/out_t3b.txt
+   [0.917, 0.831, 0.827, 0.898, 0.961]   stored: [0.917, 0.831, 0.827, 0.898, 0.961]
+PART 2  the ratio (1/lam) / (1/k_Kramers + 1/k_ED); below 1 means that the true rate is higher than the formula
+   H \ g    0.501   0.631   0.794   1.000   1.259   1.585   1.995   2.512   3.162   3.981   5.012
+    1.0    0.9576  0.9160  0.8780  0.8486  0.8333  0.8349  0.8515  0.8774  0.9057  0.9316  0.9524
+    1.5    0.9332  0.8952  0.8605  0.8334  0.8183  0.8181  0.8322  0.8567  0.8858  0.9143  0.9388
+    2.0    0.9235  0.8874  0.8547  0.8290  0.8143  0.8129  0.8249  0.8473  0.8753  0.9041  0.9299
+    2.5    0.9189  0.8843  0.8533  0.8290  0.8150  0.8134  0.8241  0.8446  0.8709  0.8988  0.9246
+    3.0    0.9164  0.8830  0.8534  0.8306  0.8178  0.8166  0.8267  0.8459  0.8706  0.8971  0.9222
+    3.5    0.9144  0.8822  0.8540  0.8328  0.8214  0.8211  0.8312  0.8495  0.8728  0.8978  0.9218
+    4.0    0.9126  0.8814  0.8547  0.8351  0.8253  0.8260  0.8365  0.8543  0.8765  0.9001  0.9228
+    5.0    0.9087  0.8795  0.8555  0.8393  0.8326  0.8359  0.8476  0.8653  0.8858  0.9070  0.9271
+    6.0    0.9044  0.8770  0.8558  0.8427  0.8392  0.8450  0.8581  0.8758  0.8953  0.9146  0.9326
+  smallest: 0.8129 at H = 2 and g = 1.585; the true rate is 23.0% higher there
+PART 3  a finer grid around it: H in steps of 0.1, g in steps of 4.7%
+  smallest: 0.8116 at H = 2.1 and g = 1.446; the true rate is 23.2% higher there   (inside this grid)
+  for comparison, the smallest over g at H = 1: 0.8319 (20.2% higher)
+  for comparison, the smallest over g at H = 3: 0.8157 (22.6% higher)
+  for comparison, the smallest over g at H = 5: 0.8325 (20.1% higher)
+PART 4  the smallest value with larger bases
+  as above 0.811636 | 36 Fourier modes for 24: 0.811636 | twice the levels of velocity: 0.811636 | four times the grid of energies: 0.811637
+  largest change 4.9e-07
+done

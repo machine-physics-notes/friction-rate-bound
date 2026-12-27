@@ -26,7 +26,7 @@ Points checked:
 - Domain step: <A psi,u_l> = -<psi,A u_l> for H1_p functions with A psi in H^-1_p is the standard kinetic-space skewness (by mollification). I cite it, I did not prove it.
 - Equality x^2/2, f = x^2: Q = 2(g+1/g), Qh = Ql = 2. Confirmed. (See the correction at the end.)
 Numerics: Hermite-Fourier continued fraction and a separate Reeb-graph quadrature for Ql (agree with g->0). Differential evolution over 14 parameters
-(V, f, g; 8 runs, ~2300 evaluations each): smallest slack +3.2e-4, never negative. 2D nonseparable torus consistent.
+(V, f, g; 8 runs, ~2300 evaluations each): smallest slack +3.2e-4, never negative. 2D nonseparable torus consistent. (Added by the author of the page on 27 December 2026: for the sum bound C1 this last sentence has no support from `t2d.py`, which left out the term Ql/g; see the corrections at the end. The sum in two dimensions is tested in `../torus2d.py`, with a larger value in place of Ql.)
 
 ## C2 TRUE (Q and D)
 s is the mu-average of s_w = (w^2-g^2)/(w^2+g^2), and each sech obeys q_w(g e^c)/q_w(g) = 1/(cosh c - s_w sinh c). That is convex in s_w:
@@ -63,7 +63,7 @@ Andersen, 60 random potentials: no violation of |s| <= 1 or of C1 with Ql replac
 
 ## C8 TRUE as defined in the brief (I tried to break it and could not)
 The field adds B(p1 d2 - p2 d1) (or B(x)) to A; it is skew, so every proof above goes through, and A u(x) = p.grad u is unchanged, so Qh is the ordinary field-free Smoluchowski value.
-Parity is lost, but parity was never needed. 2D nonseparable torus with B = 3, isotropic and anisotropic Gamma: |s| < 1, C1 fine. Random skew A without parity: |s| <= 1.
+Parity is lost, but parity was never needed. 2D nonseparable torus with B = 3, isotropic and anisotropic Gamma: |s| < 1, C1 fine. (Added by the author of the page on 27 December 2026: "C1 fine" has no support from `t2d.py`, for the same reason; the slopes it printed are not affected. See the corrections at the end.) Random skew A without parity: |s| <= 1.
 Two readings ARE false, and the smallest counterexample is explicit: V = |x|^2/2 in 2D, f = |x|^2 - 2, Q(g) = 2g + 2(1+B^2)/g exactly.
 (i) If "overdamped" keeps the field, dx = -(g-BJ)^-1 grad V dt + noise, then Q_over = 2g + 2B^2/g, and Q_over + Ql/g = 2g + 2(1+2B^2)/g > Q. At B = g = 1: 8 against Q = 6.
 (ii) If Ql is taken without the field: f = x1^2-x2^2, B = 0.5: Ql(0) = 2 but g Q -> 0. At g = 0.1: bound 20.2, Q = 0.97.
